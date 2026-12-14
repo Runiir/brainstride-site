@@ -20,5 +20,5 @@ answer within two working days.
 ## Your data
 
 Everything you do in Brainstride stays on your phone; there is no account. To move to a new phone, use
-Settings › Export & backup › Backup in the app, then restore the file on the new phone. See the
+Settings › Export & backup › Full backup in the app, then Restore that file on the new phone. See the
 [privacy policy](../privacy/).
