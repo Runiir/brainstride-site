@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Brainstride privacy policy
 
-Last updated: 14 December 2026
+Last updated: 21 December 2026
 
 ## The short version
 
@@ -16,6 +16,8 @@ Brainstride keeps everything on your iPhone. There is no account, and the app se
 Your sessions and results, your plan and goals, your own activities and programs, and your settings are stored on the phone and nowhere else. If you allow it, your iPhone backup (iCloud or a computer) includes them, like any app’s data.
 
 Voice recordings in the speaking games are only for you to listen back to. They stay on the phone.
+
+If you choose Voice in Word Sprint, your phone turns what you say into words, with speech recognition that runs on the phone itself. The sound is never saved or sent; only the words are kept, with your result. The first time, your phone may download a speech pack from Apple.
 
 ## Apple Health
 
